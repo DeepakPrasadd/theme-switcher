@@ -6,7 +6,7 @@ export default function Card() {
       <a href="/">
         <img
           className="p-8 rounded-t-lg"
-          src="https://images.pexels.com/photos/31406895/pexels-photo-31406895.jpeg"
+          src="https://images.pexels.com/photos/31406895/pexels-photo-31406895.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
           alt="product_image1"
         />
       </a>

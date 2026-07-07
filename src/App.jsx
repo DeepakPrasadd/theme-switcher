@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ThemeProvider } from "./contexts/theme";
+import { ThemeProvider } from "./contexts/Theme";
 import ThemeButton from "./components/ThemeButton";
 import Card from "./components/Card";
 
